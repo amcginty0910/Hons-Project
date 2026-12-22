@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: aqua;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 0 16px;
+    background-color: blue;
+    color: aqua;
+}
+
+nav h1 {
+    margin: 0;
+    white-space: nowrap;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: blue;
+}
+
+ul li {
+    float: none;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+#selected {
+    background-color: #111111;
+}
+
+#chat{
+    position: fixed;
+     bottom: 0;
+     right: 0;
+    padding: 10px;
+}
